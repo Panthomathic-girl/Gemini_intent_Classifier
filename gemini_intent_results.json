@@ -1,0 +1,34 @@
+[
+  {
+    "query": "How do I request a refund for my advertisement?",
+    "response": {
+      "intent": "Refund",
+      "confidence": 1.0,
+      "explanation": "The query directly asks about the process of requesting a refund for an advertisement."
+    }
+  },
+  {
+    "query": "Does Rajasthan Patrika have a mobile app?",
+    "response": {
+      "intent": "Rajasthan Patrika",
+      "confidence": 0.98,
+      "explanation": "The query directly asks about Rajasthan Patrika's services, specifically its mobile app."
+    }
+  },
+  {
+    "query": "what is rp",
+    "response": {
+      "intent": "Rajasthan Patrika",
+      "confidence": 0.9,
+      "explanation": "The query 'what is rp' is a direct question about the entity 'Rajasthan Patrika', which 'rp' commonly abbreviates."
+    }
+  },
+  {
+    "query": "customer flow of rajasthan patrika",
+    "response": {
+      "intent": "Customer",
+      "confidence": 0.95,
+      "explanation": "The query is specifically about a 'customer flow,' which falls under customer processes or support, not about the entity 'Rajasthan Patrika' itself."
+    }
+  }
+]
